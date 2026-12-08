@@ -1,6 +1,6 @@
 # Vitamine D — Product & Architecture Spec (v0.1)
 
-> Name: **Vitamine D** (no domain purchase planned: free `*.vercel.app` address). Moderator: the product owner. Status: draft for review, nothing built yet.
+> Name: **Vitamine D** (no domain purchase planned: free `*.vercel.app` address). Moderator: the product owner. Status: living spec; spikes S1–S4 and milestone M1 are done (see [HANDOFF.md](HANDOFF.md) for where to resume).
 > Facts marked ✓ were probed on 2026-11-23 (endpoints answered / docs read). Facts marked **[?]** are unverified and listed in [§14](#14-open-questions--risks).
 
 ## 1. Goal

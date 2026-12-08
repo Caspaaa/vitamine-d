@@ -2,6 +2,7 @@
 
 Where is the sun right now in Brussels? A mobile-first web app that shows the live shadows of every building and tree for any date and time, and (next) suggests nearby terraces, parks and squares that are sunny now or soon.
 
+- **Resuming the work (any person or AI): start with [docs/HANDOFF.md](docs/HANDOFF.md)**
 - Product and design: [docs/SPEC.md](docs/SPEC.md)
 - Current state: [docs/M1-shadows-on-brussels.md](docs/M1-shadows-on-brussels.md) (milestone M1)
 - De-risking spikes: [S1 renderer](docs/spikes/S1-shadow-renderer.md) · [S2 horizon profiles](docs/spikes/S2-horizon-profiles.md) · [S3 terrace positions](docs/spikes/S3-terrace-positions.md) · [S4 pipeline and hosting](docs/spikes/S4-pipeline-hosting.md)
